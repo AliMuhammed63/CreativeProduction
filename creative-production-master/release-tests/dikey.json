@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "file": "Kirma-Esik.mp4",
+  "sha256": "4c4324132c8972cb40acb9ee3cc4c86c993b050f6a9628efe7a188ea409e467c",
+  "resolution": [
+    720,
+    1280
+  ],
+  "fps": 24,
+  "frameCount": 288,
+  "seconds": 12,
+  "video": "H.264, 4:2:0, BT.709",
+  "audio": "AAC stereo 48 kHz",
+  "integratedLufs": -17.94,
+  "truePeakDbtp": -3.61,
+  "fullDecode": true,
+  "timedCaptionsVerified": true,
+  "physicalListeningTest": false
+}

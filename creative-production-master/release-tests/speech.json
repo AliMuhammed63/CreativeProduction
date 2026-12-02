@@ -1,0 +1,60 @@
+{
+  "source_text": "Eksen, bakır ve seramikten yapılmış bir kinetik heykel.",
+  "tts": [
+    {
+      "sample_rate": "22050",
+      "duration": "3.482993"
+    }
+  ],
+  "mouth_cues": 24,
+  "asr": [
+    {
+      "text": " Eksan bakır ve seramikten yapılmış bir kineti keikar.",
+      "start": 0.0,
+      "end": 3.34,
+      "words": [
+        {
+          "text": " Eksan",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "text": " bakır",
+          "start": 0.58,
+          "end": 0.96
+        },
+        {
+          "text": " ve",
+          "start": 0.96,
+          "end": 1.1
+        },
+        {
+          "text": " seramikten",
+          "start": 1.1,
+          "end": 1.76
+        },
+        {
+          "text": " yapılmış",
+          "start": 1.76,
+          "end": 2.26
+        },
+        {
+          "text": " bir",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "text": " kineti",
+          "start": 2.46,
+          "end": 2.84
+        },
+        {
+          "text": " keikar.",
+          "start": 2.84,
+          "end": 3.34
+        }
+      ]
+    }
+  ],
+  "asr_quality": "manual correction required"
+}

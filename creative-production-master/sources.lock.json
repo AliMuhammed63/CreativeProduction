@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-14",
+  "sources": [
+    {
+      "id": "remotion",
+      "url": "https://github.com/remotion-dev/skills",
+      "revision": "7e541aa4d7361dfaca0780a565a47307eb7bdfbb",
+      "license": "NO_REPO_LICENSE_FOUND",
+      "integration": "external official install + original API adapter",
+      "distribution": "Full snapshot inventory in the 1.0.0 ZIP"
+    },
+    {
+      "id": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "revision": "fe8d93056cbec121367fc6cfd2dbcab0bc7f17ee",
+      "license": "Apache-2.0",
+      "integration": "licensed documentation snapshot + normalized adapter",
+      "distribution": "Full snapshot inventory in the 1.0.0 ZIP"
+    },
+    {
+      "id": "blix",
+      "url": "https://github.com/blixvip/skills",
+      "revision": "862e0411fc99f56e96d11f37f1c91c53541f4a85",
+      "license": "MIT",
+      "integration": "licensed documentation snapshot + normalized adapter",
+      "distribution": "Full snapshot inventory in the 1.0.0 ZIP"
+    },
+    {
+      "id": "aftereffects",
+      "url": "https://github.com/prvctice/after-effects-agent-skill",
+      "revision": "d918558a3e53648e47a008c971dfeb5718f9c6f2",
+      "license": "MIT",
+      "integration": "licensed documentation snapshot + normalized adapter",
+      "distribution": "Full snapshot inventory in the 1.0.0 ZIP"
+    },
+    {
+      "id": "maps",
+      "url": "https://github.com/iart-ai/map-animation-skills",
+      "revision": "c8ef8463f5a4a8aa35ff0c6c17f42e52bbf588a5",
+      "license": "MIT",
+      "integration": "licensed documentation snapshot + normalized adapter",
+      "distribution": "Full snapshot inventory in the 1.0.0 ZIP"
+    }
+  ],
+  "releaseSha256": "a37e1b43c33051214c960926d7a0e010eb774c27c6a7d25aae4928effe285152"
+}

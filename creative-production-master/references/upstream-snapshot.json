@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-01",
+  "entries": [
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "revision": "c99686171cfa903ba3c8912c0ed7802da8c6be10",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "revision": "5dc79e68e4d0e7d900b20fab35bc8c5497ccf475",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "motion-canvas/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas",
+      "revision": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "archived": false,
+      "license_hint": "MIT"
+    },
+    {
+      "repo": "blender/blender",
+      "url": "https://github.com/blender/blender",
+      "revision": "8abdc6ec21509a310851c81f10048988de68e566",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "revision": "f45a79f62997ee2ee23611a121ec67325e8a7395",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "revision": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "archived": false,
+      "license_hint": null
+    },
+    {
+      "repo": "agentskills/agentskills",
+      "url": "https://github.com/agentskills/agentskills",
+      "revision": "83021e2be457a9b6679148719c1f6074f0ad975e",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "archived": false,
+      "license_hint": null
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "revision": "77001c96f9507be0f4d009b83210a384a5e08bda",
+      "archived": false,
+      "license_hint": "MIT"
+    },
+    {
+      "repo": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "revision": "3b8cb5d047408a1cc0d5430deea6d2d85ec67073",
+      "archived": false,
+      "license_hint": "GPL-3.0"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "revision": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "AcademySoftwareFoundation/OpenTimelineIO",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+      "revision": "363d71e8a98626df89dc2762c3768666dc3f7c2f",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "mltframework/mlt",
+      "url": "https://github.com/mltframework/mlt",
+      "revision": "c2eb23979eacbfaf5b06ba997f6e71651ed2ea60",
+      "archived": false,
+      "license_hint": "LGPL-2.1"
+    },
+    {
+      "repo": "KDE/kdenlive",
+      "url": "https://github.com/KDE/kdenlive",
+      "revision": "697fb4cd80eb45ef8fd5add6a10e04579f69ceea",
+      "archived": false,
+      "license_hint": "GPL-3.0"
+    },
+    {
+      "repo": "OpenShot/libopenshot",
+      "url": "https://github.com/OpenShot/libopenshot",
+      "revision": "be178c556439594f0ef2e2018e2e76a7b3577c98",
+      "archived": false,
+      "license_hint": "LGPL-3.0"
+    },
+    {
+      "repo": "Breakthrough/PySceneDetect",
+      "url": "https://github.com/Breakthrough/PySceneDetect",
+      "revision": "7136a77ccdde910b8c88d2e8d4a7d7cdbd95b17a",
+      "archived": false,
+      "license_hint": "BSD-3-Clause"
+    },
+    {
+      "repo": "AcademySoftwareFoundation/OpenColorIO",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenColorIO",
+      "revision": "22dd9c4faa0d1b7cfb3d64d1a6e9cb454acc6cfd",
+      "archived": false,
+      "license_hint": "BSD-3-Clause"
+    },
+    {
+      "repo": "AcademySoftwareFoundation/openexr",
+      "url": "https://github.com/AcademySoftwareFoundation/openexr",
+      "revision": "4439184b5612af6be1635be440be4cc350a1ffa4",
+      "archived": false,
+      "license_hint": "BSD-3-Clause"
+    },
+    {
+      "repo": "AcademySoftwareFoundation/OpenImageIO",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenImageIO",
+      "revision": "c4b550870cd2b685d3b341afff830275dbebc291",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "NatronGitHub/Natron",
+      "url": "https://github.com/NatronGitHub/Natron",
+      "revision": "254bbb31ee72b770622392301b11fc97c35b60c4",
+      "archived": false,
+      "license_hint": "GPL-2.0"
+    },
+    {
+      "repo": "PixarAnimationStudios/OpenUSD",
+      "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+      "revision": "72d7fe3b8e67828e8d8f1d7c80ffe22b1536a16c",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "KhronosGroup/glTF-Blender-IO",
+      "url": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "revision": "620515ef37b8f420b71b37fd8f4140637eb2b176",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "opencv/opencv",
+      "url": "https://github.com/opencv/opencv",
+      "revision": "fb09057c677c554d9fae3add688076a540a9c17d",
+      "archived": false,
+      "license_hint": "Apache-2.0"
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "revision": "d9e719ead762b978bab04d22b25b089e5ba03dbb",
+      "archived": false,
+      "license_hint": "GPL-3.0"
+    },
+    {
+      "repo": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "revision": "637c86fd63af247eee6adde55fb9280a8e2ac422",
+      "archived": false,
+      "license_hint": "MIT"
+    },
+    {
+      "repo": "vega/vega-lite",
+      "url": "https://github.com/vega/vega-lite",
+      "revision": "2e892a15c227f72022c2d7c04135e375a1bdae04",
+      "archived": false,
+      "license_hint": "BSD-3-Clause"
+    },
+    {
+      "repo": "OHF-Voice/piper1-gpl",
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "revision": "a95d40da48580e4052988dd1cdc87e6873ec6c8c",
+      "archived": false,
+      "license_hint": "GPL-3.0"
+    },
+    {
+      "repo": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "revision": null,
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "repo": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "revision": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "archived": false,
+      "license_hint": "BSD-2-Clause"
+    },
+    {
+      "repo": "DanielSWolf/rhubarb-lip-sync",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "revision": "9b9573cd21b253c9ba58739bbd1aa0b50b991bff",
+      "archived": false,
+      "license_hint": "NOASSERTION"
+    },
+    {
+      "repo": "audacity/audacity",
+      "url": "https://github.com/audacity/audacity",
+      "revision": null,
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "repo": "LMMS/lmms",
+      "url": "https://github.com/LMMS/lmms",
+      "revision": null,
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "repo": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "revision": null,
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "repo": "xiph/rnnoise",
+      "url": "https://github.com/xiph/rnnoise",
+      "revision": null,
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

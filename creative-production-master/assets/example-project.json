@@ -1,0 +1,76 @@
+{
+  "title": "Eksen",
+  "width": 768,
+  "height": 432,
+  "fps": 24,
+  "theme": {
+    "bg": "#172B30",
+    "fg": "#FFF1DD",
+    "accent": "#DD975E"
+  },
+  "shots": [
+    {
+      "id": "isim",
+      "engine": "hyperframes",
+      "title": "Eksen",
+      "frames": 48,
+      "subtitle": "Kinetik heykel etüdü"
+    },
+    {
+      "id": "cizgi",
+      "engine": "motion-canvas",
+      "title": "Bir eksen, üç yörünge.",
+      "frames": 36
+    },
+    {
+      "id": "heykel",
+      "engine": "blender",
+      "title": "Bakır ve seramik",
+      "frames": 48,
+      "samples": 6
+    },
+    {
+      "id": "kesit",
+      "engine": "ffmpeg",
+      "title": "Kesitten hacme",
+      "frames": 24,
+      "source": "assets/profile.png",
+      "fadeIn": 5
+    },
+    {
+      "id": "son",
+      "engine": "remotion",
+      "title": "Denge, hareketle.",
+      "frames": 48,
+      "subtitle": "Bakır  /  Seramik  /  Işık"
+    }
+  ],
+  "audio": [
+    {
+      "path": "assets/score.wav"
+    }
+  ],
+  "captions": [
+    {
+      "start": 5,
+      "end": 42,
+      "text": "Eksen. Kinetik heykel etüdü."
+    },
+    {
+      "start": 53,
+      "end": 81,
+      "text": "Bir eksen, üç yörünge."
+    },
+    {
+      "start": 87,
+      "end": 128,
+      "text": "Bakır halkalar bir eksen etrafında dönüyor."
+    },
+    {
+      "start": 161,
+      "end": 198,
+      "text": "Denge, hareketle."
+    }
+  ],
+  "maxTruePeak": -1
+}

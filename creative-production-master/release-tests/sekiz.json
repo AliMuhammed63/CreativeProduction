@@ -1,0 +1,19 @@
+{
+  "frames": 12,
+  "fps": 24,
+  "size": [
+    7680,
+    4320
+  ],
+  "checks": {
+    "size": true,
+    "fps": true,
+    "frames": true,
+    "duration": true,
+    "audio": true,
+    "codec": true,
+    "color": true,
+    "full_decode": true
+  },
+  "sha256": "47272f86b71e9e160ab95207bdd22bf918c74ebed2b71307f4aaa62be78defd8"
+}

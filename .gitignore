@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+checks-tmp/
+.render-*/
+runtime/tmp/
+.ultra-motion.lock
+*.zip
+.DS_Store
+Thumbs.db

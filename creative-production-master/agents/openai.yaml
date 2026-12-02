@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Production Master"
+  short_description: "Tek hedefle çok motorlu video ve animasyon üretimi"
+  default_prompt: "$creative-production-master ile hedefimi gerçek video, kaynak ve altyazı teslimine dönüştür."

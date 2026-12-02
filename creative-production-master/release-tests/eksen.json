@@ -1,0 +1,35 @@
+{
+  "frames": 204,
+  "fps": 24,
+  "size": [
+    768,
+    432
+  ],
+  "checks": {
+    "size": true,
+    "fps": true,
+    "frames": true,
+    "duration": true,
+    "audio": true,
+    "codec": true,
+    "color": true,
+    "sound_format": true,
+    "sound_length": true,
+    "loudness": true,
+    "peak": true,
+    "full_decode": true
+  },
+  "sha256": "bd35d6929819841306157b147274dd62c843c48dda957f9a3963af823092146e",
+  "measured_audio": {
+    "input_i": "-21.76",
+    "input_tp": "-8.81",
+    "input_lra": "1.00",
+    "input_thresh": "-31.91",
+    "output_i": "-24.29",
+    "output_tp": "-11.48",
+    "output_lra": "0.50",
+    "output_thresh": "-34.39",
+    "normalization_type": "dynamic",
+    "target_offset": "0.29"
+  }
+}
